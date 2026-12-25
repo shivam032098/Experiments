@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #e5e7eb;
+  padding: 24px;
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 36px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.left_container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.tag {
+  display: inline-block;
+  width: fit-content;
+  background: #fef9c3;
+  color: #ca8a04;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.content h1 {
+  margin: 0 0 12px;
+  font-size: 40px;
+  line-height: 1.1;
+}
+
+.content p {
+  margin: 0;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.contact {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 20px;
+}
+
+.contact p {
+  margin: 0;
+  font-weight: 600;
+}
+
+.right_container {
+  background: #f5c400;
+  border-radius: 20px;
+  padding: 28px;
+}
+
+.project-form {
+  display: grid;
+  gap: 16px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field label {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: #f8d95b;
+  font-size: 15px;
+}
+
+.submit-btn {
+  justify-self: start;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 999px;
+  background: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+  gap: 10px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
+.contact p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.contact i {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #0f1115;
+  color: #ffffff;
+  display: inline-grid;
+  place-items: center;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: #d9dce0; /* outer shade */
+  padding: 36px 24px;
+  display: grid;
+  place-items: center;
+}
+@media (max-width: 768px) {
+  body {
+    padding: 16px;
+    align-items: start;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    padding: 24px;
+    gap: 24px;
+    border-radius: 20px;
+  }
+
+  .content h1 {
+    font-size: 32px;
+  }
+
+  .contact {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .right_container {
+    padding: 22px;
+  }
+}
